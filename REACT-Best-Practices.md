@@ -19,6 +19,6 @@
 
 * ### **[Styling your components](https://github.com/AndelaOSP/Andela-Socials/wiki/REACT-Best-Practices---Styling-your-components.)**
 
-* ### **[Folder Structure](https://github.com/AndelaOSP/Andela-Socials/wiki/REACT-Best-Practices---Folder-Struc#folder-structureture)**
+* ### **[Folder Structure](https://github.com/AndelaOSP/Andela-Socials/wiki/REACT-Best-Practices---Folder-Structure#folder-structure)**
 
 
