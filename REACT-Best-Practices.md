@@ -5,7 +5,7 @@ A React component is basically any part of your UI. When designing components, a
 **1. Break The UI Into A Component Hierarchy:**
 
 Typically a single view of a user interface (e.g., the tree or trunk) is divided into logical chunks (e.g., branches). The tree becomes the starting component (e.g., a layout component) and then each chunk in the UI will become a sub-component that can be further divided into sub-components (i.e., sub-branches). This not only keeps our UI organized but it also allows data and state changes to logically flow from the tree to the branches, and then the sub branches.
-
+![](https://drive.google.com/open?id=1h6AixbQpyopMbb-R8MPWkgqwfgsGVjvo)
 --insert image here--
 
 **2. Choosing the right Components:**
