@@ -175,8 +175,6 @@ Example:
 
 ![image](https://lh6.googleusercontent.com/1W2Y6hDASb1wQMkKTeJqhWovxGao4kh6ZEMYviSdLPDu3aHHviPe7tbTz2WW8T0jvCzY0RyiTA-w6R3GLxmvMUKRkMgB4oAXQZdiII-4KcoXJbCRuxST0wQ45i9U0V988Zll3C1s)
 
-# **Test your React components**
-The goal of unit testing is to segregate each part of the program and test that the individual parts are working correctly. It isolates the smallest piece of testable software from the remainder of the code and determines whether it behaves exactly as you expect. We can find bugs in early stage. For more on testing in this project, checkout the [Testing Best Practices section](http://link.to.test.section) on this wiki.
 
 # **Folder Structure**
 Folder structure is very important when there is a large project at hand, because if the files are not well placed or segregated, developers often get confused and waste precious time looking for files.
