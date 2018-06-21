@@ -56,9 +56,9 @@ This makes the scss file human readable and easy to understand
 
 When writing media queries, target specific devices and apply the required style. Here is an example
 ```
-@media only screen and (min-width: 768px) and (max-device-aspect-ratio: 9/16){
+    @media only screen and (min-width: 768px) and (max-device-aspect-ratio: 9/16){
 	body{
 		font-size: 20px;
-} cod
-}
+        }
+    }
 ```
