@@ -20,7 +20,9 @@ It should be noted that you can have a block inside another block. Here is an ex
 ### Element
 
 This represents a composite part of the block that cannot be used separately. A simple scenario is that a button class can have a text inside it, hence could be described as button-text. The element answers the question, ‘What is this?’. Thus it could be an item or a text. The structure of an element's full name is:
+
 *block-name__element-name*
+
 The element name is separated from the block name with a double underscore (__). Below is a good example of the element:
 ```
 <form class="search-form">
@@ -32,8 +34,11 @@ The element name is separated from the block name with a double underscore (__).
 ### Modifier
 
 This describes the appearance of the element or block. It answers the question, ‘What does this look like?’ and ‘How does this act?’. The structure of the modifier's full name follows the pattern: 
+
 *block-name_modifier-name_modifier-value*
+
 *block-name__element-name_modifier-name_modifier-value*
+
 The modifier name is separated from the block or element name by a single underscore (_). Find examples of the modifier below:
 ```
 <form class="search-form">
@@ -45,7 +50,7 @@ The modifier name is separated from the block or element name by a single unders
 ```
 Points worth noting with the modifier: 
 
-**_You can give a modifier a name and value both separated with an underscore(_)_**
+**_You can give a modifier a name and value both separated with an underscore(\_)_**
 This is shown below:
 ```
 <div class=”search-form__button search-form__button_width_medium”></div>
