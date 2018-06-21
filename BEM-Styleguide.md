@@ -28,3 +28,40 @@ The element name is separated from the block name with a double underscore (__).
     <button class="search-form__button">Search</button>
 </form>
 ```
+
+### Modifier
+
+This describes the appearance of the element or block. It answers the question, ‘What does this look like?’ and ‘How does this act?’. The structure of the modifier's full name follows the pattern: 
+*block-name_modifier-name_modifier-value*
+*block-name__element-name_modifier-name_modifier-value*
+The modifier name is separated from the block or element name by a single underscore (_). Find examples of the modifier below:
+```
+<form class="search-form">
+    <input class="search-form__input">
+    <button class="search-form__button search-form__button_disabled">
+	Search
+    </button>
+</form>
+```
+Points worth noting with the modifier: 
+
+**_You can give a modifier a name and value both separated with an underscore(_)_**
+This is shown below:
+```
+<div class=”search-form__button search-form__button_width_medium”></div>
+```
+This is referred to as the key value pair of modifiers
+
+**_A modifier cannot be used without the modified block or element beside it._**
+**Wrong Implementation**
+```
+<div class=”search-form__button_width_medium”></div>
+```
+**Right Implementation**
+```
+<div class=”search-form__button search-form__button_width_medium”></div> 
+```
+
+### Why BEM?
+
+BEM provides solutions for all the frontend technologies: CSS, JavaScript, templating; and also for building process of your web application. The methodology is applicable anywhere. However, to apply this in JavaScript and templating you would need special frameworks whereas in CSS you may just follow the methodological recommendations. The CSS part of BEM is the easiest to take into your development process. This is why many use only it. BEM CSS will be easier to coordinate with modular JavaScript and blocks-based project file structure. BEM CSS unambiguously defines which CSS belongs to a piece of interface and this makes it easier to know which part of the code to remove and what it does.
