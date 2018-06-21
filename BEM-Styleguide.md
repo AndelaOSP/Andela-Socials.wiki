@@ -51,6 +51,7 @@ The modifier name is separated from the block or element name by a single unders
 Points worth noting with the modifier: 
 
 **_You can give a modifier a name and value both separated with an underscore(\_)_**
+
 This is shown below:
 ```
 <div class=”search-form__button search-form__button_width_medium”></div>
@@ -58,6 +59,7 @@ This is shown below:
 This is referred to as the key value pair of modifiers
 
 **_A modifier cannot be used without the modified block or element beside it._**
+
 **Wrong Implementation**
 ```
 <div class=”search-form__button_width_medium”></div>
