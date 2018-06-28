@@ -1,6 +1,6 @@
 # **Component Testing**
 
-## Each test must be runnable in complete isolation
+### Each test must be runnable in complete isolation
 A way to decrease test suite runtime is to increase the number of tests being run at the same time. Splitting up work typically happens at the file level, so at a minimum, a test file should not rely on any state from a previous test file.
 Tests can also fail at any step. Each `it` block is run regardless of previously run `it` blocks. If one `it` block relies on the state left by another `it` block, cascading failures can happen that are very difficult to understand. Use `before` to run once per describe block and `beforeEach` to run once per nested `it` block.
 
@@ -54,7 +54,7 @@ describe('Searches Page', () => {
 })
 ```
 
-## Assertions should be obvious
+### Assertions should be obvious
 Cypress uses Chai and also includes two extra matcher suites: chai-sinon and chai-jquery. The Cypress documentation lists them all here: https://docs.cypress.io/guides/references/assertions.html. A common problem is expecting something to be true which leads to unhelpful assertion failures. Bad assertions prevent using the `cy.should` shorthand. Finding the right matcher does take more time, but the failure messages help narrow down what failed.
 A good practice is to force an assertion to fail and see if the error message and the Cypress Log output is enough to know why. It is easiest to put `a .only` on the `it` block you're evaluating. This way the application will stop where a screenshot is normally taken and you're left to debug as if you were debugging a real failure. This practice will help you write better tests.
 ```
@@ -77,7 +77,7 @@ cy
   .should('have.length', 2) // expected '[ <div[data-testid=Tab]>, 4 more... ]' to have a length of 2 but got 5
 ```
 
-## Selecting Elements
+### Selecting Elements
 Every test you write will include selectors for elements. To save yourself a lot of headaches, you should write selectors that are resilient to changes.
 
 Oftentimes we see users run into problems targeting their elements because:
@@ -104,7 +104,7 @@ Other attributes that can be considered are:
 * data-testid
 * Data-test
 
-## Text Content
+### Text Content
 If the content of the element changed, would you want the test to fail?
 * If the answer is yes: then use “cy.contains()”
 * If the answer is no: then use a data attribute.
