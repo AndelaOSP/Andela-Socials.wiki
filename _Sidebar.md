@@ -1,5 +1,6 @@
   * [Home](./Home) 
   * [BEM Styleguide](./BEM-Styleguide)
+  * [SCSS Styleguide](./SCSS-Best-Practices)
   * [REACT Best Practices](./REACT-Best-Practices)
     * [Components](./REACT-Best-Practices---Components)
     * [Props](./REACT-Best-Practices---Props)
