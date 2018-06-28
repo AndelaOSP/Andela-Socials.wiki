@@ -11,3 +11,10 @@
     * [Making HTTP Requests](./REACT-Best-Practices---Making-HTTP-Requests)
     * [Styling your components.](./REACT-Best-Practices---Styling-your-components.)
     * [Folder Structure](./REACT-Best-Practices---Folder-Structure)
+* [REACT Testing Best Practices](./REACT-Testing-Best-Practices)
+    * [Testing Pyramid](./REACT-Testing-Best-Practices--Testing-Pyramid)
+    * [Component Testing](./REACT-Testing-Best-Practices--Component-Testing)
+    * [End to End Testing](./REACT-Testing-Best-Practices--End-to-End-Testing)
+
+
+
