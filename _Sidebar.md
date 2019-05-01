@@ -1,4 +1,5 @@
   * [Home](./Home) 
+  * [Architecture](./Architecture)
   * [Writing SCSS](./Writing-SCSS)
     * [BEM Styleguide](./BEM-Styleguide)
     * [SCSS Styleguide](./SCSS-Best-Practices)
