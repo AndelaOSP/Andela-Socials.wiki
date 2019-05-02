@@ -1,5 +1,6 @@
   * [Home](./Home) 
   * [Architecture](./Architecture)
+  * [UX Design](./UX-Design)
   * [Writing SCSS](./Writing-SCSS)
     * [BEM Styleguide](./BEM-Styleguide)
     * [SCSS Styleguide](./SCSS-Best-Practices)
